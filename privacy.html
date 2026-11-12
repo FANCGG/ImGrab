@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大脑袋主图 · 隐私政策</title>
+<style>
+  :root {
+    --ink: #16181d;
+    --ink-2: #4a4f5a;
+    --ink-3: #7b8290;
+    --line: #e4e6ea;
+    --bg: #ffffff;
+    --bg-2: #f7f8fa;
+    --accent: #111111;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg-2);
+    color: var(--ink);
+    font: 16px/1.75 -apple-system, "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 36px;
+  }
+  .logo {
+    width: 52px; height: 52px;
+    border-radius: 12px;
+    background: #fff;
+    border: 1.5px solid var(--accent);
+    display: grid;
+    place-items: center;
+    flex: none;
+  }
+  .logo svg { display: block; }
+  h1 {
+    font-size: 24px;
+    line-height: 1.3;
+    margin: 0 0 4px;
+    letter-spacing: -0.01em;
+  }
+  .sub { color: var(--ink-3); font-size: 14px; margin: 0; }
+  h2 {
+    font-size: 18px;
+    margin: 40px 0 12px;
+    letter-spacing: -0.01em;
+  }
+  p { margin: 0 0 14px; color: var(--ink-2); }
+  ul { margin: 0 0 14px; padding-left: 20px; color: var(--ink-2); }
+  li { margin-bottom: 6px; }
+  strong { color: var(--ink); font-weight: 600; }
+  .lead {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 20px 22px;
+    margin-bottom: 8px;
+  }
+  .lead p { margin: 0; color: var(--ink); font-size: 17px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 0 16px;
+    font-size: 15px;
+  }
+  th, td {
+    text-align: left;
+    padding: 11px 12px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+    color: var(--ink-2);
+  }
+  th {
+    color: var(--ink-3);
+    font-weight: 500;
+    font-size: 13px;
+    letter-spacing: 0;
+    white-space: nowrap;
+    background: var(--bg-2);
+  }
+  td:first-child { color: var(--ink); width: 34%; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 13.5px;
+    background: var(--bg-2);
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    padding: 1px 6px;
+    color: var(--ink);
+  }
+  footer {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+    color: var(--ink-3);
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #f2f3f5; --ink-2: #b9bec9; --ink-3: #8b919d;
+      --line: #2b2f37; --bg: #16181d; --bg-2: #0f1115; --accent: #ffffff;
+    }
+    .logo { background: #fff; }
+    .lead { background: #1a1d23; }
+    th { background: #1a1d23; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="logo">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true">
+        <path d="M 8.9 12.2 L 15.1 18.6 L 21.3 12.2" fill="none" stroke="#111"
+              stroke-width="3.4" stroke-linejoin="miter"/>
+      </svg>
+    </div>
+    <div>
+      <h1>大脑袋主图 · 隐私政策</h1>
+      <p class="sub">适用于 Microsoft Edge / Chrome 浏览器扩展 · 版本 1.9.29</p>
+    </div>
+  </header>
+
+  <div class="lead">
+    <p><strong>一句话：这个扩展不收集你的任何数据。</strong>它不联网、不上传、不统计，作者不知道你是谁，也不知道你下载了什么。</p>
+  </div>
+
+  <h2>它在你电脑上做什么</h2>
+  <p>当你在淘宝、天猫或京东的商品详情页点击扩展图标时，扩展会：</p>
+  <ul>
+    <li>在当前页面读取<strong>已经加载出来</strong>的图片和视频地址；</li>
+    <li>把这些地址交给浏览器，由浏览器直接下载到你本机的下载目录；</li>
+    <li>需要时在本地把 webp 图片转成你选择的 jpg / png 格式。</li>
+  </ul>
+  <p>以上全部在你的浏览器内完成。<strong>没有任何一步会把数据发回作者或第三方。</strong></p>
+
+  <h2>收集哪些数据</h2>
+  <table>
+    <thead>
+      <tr><th>数据类型</th><th>是否收集</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>个人身份信息</td><td>不收集</td></tr>
+      <tr><td>浏览历史</td><td>不收集</td></tr>
+      <tr><td>账号与登录凭据</td><td>不收集</td></tr>
+      <tr><td>位置信息</td><td>不收集</td></tr>
+      <tr><td>你下载的文件内容</td><td>不读取、不上传</td></tr>
+      <tr><td>使用统计与埋点</td><td>没有</td></tr>
+    </tbody>
+  </table>
+
+  <h2>申请的权限及用途</h2>
+  <table>
+    <thead>
+      <tr><th>权限</th><th>为什么需要</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>downloads</code></td>
+        <td>把素材保存到下载目录。不读取、不修改你已有的下载记录。</td>
+      </tr>
+      <tr>
+        <td><code>scripting</code></td>
+        <td>在你点击图标时，向当前商品页注入一个只读函数，读取素材地址。不修改页面，不注入第三方代码。</td>
+      </tr>
+      <tr>
+        <td><code>activeTab</code></td>
+        <td>仅在你点击图标时临时获得当前标签页权限，用完即失效。</td>
+      </tr>
+      <tr>
+        <td><code>offscreen</code></td>
+        <td>在后台隐藏文档里做图片格式转换（webp → jpg/png），并整理「每个宝贝一个文件夹」的路径。</td>
+      </tr>
+      <tr>
+        <td><code>storage</code></td>
+        <td>保存你自己的偏好设置。只存在本机，不同步、不上传。</td>
+      </tr>
+      <tr>
+        <td>站点访问（淘宝 / 天猫 / 京东及图片 CDN）</td>
+        <td>读取商品页素材地址、下载原图所必需。只发读取请求，不回传任何用户数据。</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>第三方</h2>
+  <p>扩展不接入任何统计、广告、崩溃上报或数据分析服务。下载动作由浏览器直接向平台的图片服务器发起，<strong>不经过作者的服务器</strong>——因为作者没有服务器。</p>
+
+  <h2>关于赞赏</h2>
+  <p>设置页里有一个微信赞赏二维码，纯自愿，<strong>不锁定任何功能</strong>，扩展全部功能永久免费。不赞赏不影响任何使用。赞赏过程中不会向扩展回传任何信息。</p>
+
+  <h2>儿童隐私</h2>
+  <p>本扩展面向电商从业者，不面向儿童，也不会主动收集任何年龄相关信息。</p>
+
+  <h2>政策变更</h2>
+  <p>如果将来功能变化涉及数据处理方式，本页会同步更新并修改上方版本号。由于扩展不收集数据，目前的政策就是最终形态。</p>
+
+  <h2>联系方式</h2>
+  <p>任何疑问、数据相关请求或功能建议，写信到 <a href="mailto:fancg0324@gmail.com">fancg0324@gmail.com</a>。</p>
+
+  <footer>
+    最后更新：2026 年 11 月 12 日 · 大脑袋范同学
+  </footer>
+
+</div>
+</body>
+</html>
